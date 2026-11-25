@@ -70,8 +70,8 @@ _Osseo Practice Plans - 2026/2027_
   - USE GROUPS OF 3 IF NOT ENOUGH MAT SPACE!
   - If groups of 3:
     - [ ] 1 & 2
-    - [ ] 1 & 2
     - [ ] 1 & 3
+    - [ ] 1 & 2
     - [ ] 1 & 3
     - [ ] 2 & 1
     - [ ] 2 & 3
@@ -90,8 +90,8 @@ _Osseo Practice Plans - 2026/2027_
   - USE GROUPS OF 3 IF NOT ENOUGH MAT SPACE!
   - If groups of 3:
     - [ ] 1 & 2
-    - [ ] 1 & 2
     - [ ] 1 & 3
+    - [ ] 1 & 2
     - [ ] 1 & 3
     - [ ] 2 & 1
     - [ ] 2 & 3
@@ -117,8 +117,8 @@ _Osseo Practice Plans - 2026/2027_
 #### 4:45-4:50 DRILL - 30s Live Go - Neutral Grounded (5 min)
   - If groups of 3:
     - [ ] 1 & 2
-    - [ ] 1 & 2
     - [ ] 1 & 3
+    - [ ] 1 & 2
     - [ ] 1 & 3
     - [ ] 2 & 1
     - [ ] 2 & 3
