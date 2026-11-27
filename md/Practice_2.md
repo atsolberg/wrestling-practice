@@ -71,12 +71,11 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 4:50-5:00 Conditioning (10 min)
   - 30 second drills
+  - Team push-up and holds
   - Partner sit-ups
   - Partner leapfrogs (Aaron to demonstrate)
   - Lunges
   - Extended leg holds
-  - Team push-up and holds
-  - WWKD? (What would Kenny do)
 
 #### 5:00-5:10 Game (one-life) (10 min)
 

@@ -26,35 +26,22 @@ _Osseo Practice Plans - 2026/2027_
     - Just pushing off the mat, not letting opponent back in, can result in stalling on you
     - Best to shoot opponent off the mat
 
-#### 10:00-10:05 - Refresh (Outside Single Leg) (5 min)
-  - GOOD stance
-  - Setup - elbow tie, side step (left, left, right)
-  - Add head-pound setup
-  - Head inside, knee outside
-  - Partner is not sprawling
-  - Finish: drive up, lock leg, open hand punch armpit, end on top
-  - Other finishes to follow in later practices, keeping it simple now
-  - **WATCH MAT SPACE**, bigs on one end, littles on the other
+#### 10:00-10:05 - Show Move (Stand up) (5 min)
+  - Drill solo against wall first
+  - then with partner
 
-#### 10:05-10:15 - DRILL Practice Single Leg (10 min)
-  - **GO SLOW** - focus on perfect execution + no injuries
-  - Emphasize head-pound setup
+#### 10:05-10:15 - DRILL Practice Stand up (10 min)
+  - **GO SLOW** - focus on perfect execution
 
 #### 5 MINUTE WATER BREAK
 
-#### 10:20-10:25 - Refresh (Single Leg Defense) (5 min)
-  - 3 H's Head/Hands/Hips Defense
-  - Sprawl, hips in, laces to the mat
-  - Wizzer - very important!
-  - Clear leg
-  - Look for basic go-behind, or reset neutral
-  - Partner give enough resistance to so partner gets a good feel
+#### 10:20-10:25 - Show Move (Arm Bar) (5 min)
 
-#### 10:25-10:35 - DRILL Practice single leg defense (10 min) 
+#### 10:25-10:35 - DRILL Practice Arm Bar (10 min) 
   - **GO SLOW** - focus on perfect execution
 
 #### 10:35-10:50 DRILL - 30s Live Go (15 min)
-  - Wrestler A starts with single leg, Wrestler B defends
+  - Wrestler A starts with arm bar
   - USE GROUPS OF 3 IF NOT ENOUGH MAT SPACE!
   - If groups of 3:
     - [ ] 1 & 2
@@ -78,7 +65,6 @@ _Osseo Practice Plans - 2026/2027_
   - Partner leapfrogs (Coach Aaron to demonstrate)
   - Lunges
   - Extended leg holds
-  - WWKD? (What would Kenny do)
 
 #### 11:00-11:15 Game + Weight Room
   - Split team into 2 groups 

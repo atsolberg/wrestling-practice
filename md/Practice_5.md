@@ -1,9 +1,8 @@
 _Osseo Practice Plans - 2026/2027_
 
 # Practice #5 - Saturday Nov 28 - Optional practice 9:00am to 11:30am
-- Since it's an optional practice, not introducing much new material
 
-#### 9:00am-9:20 Warmup Game: One-life or Dodgeball (20 min)
+#### 9:00am-9:20 Warmup Game: Handball (20 min)
 
 #### 9:20-9:30 Advanced Tumbling (10 min)
   - Run in a circle and do the tumbling drill on one long side
@@ -19,76 +18,62 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 9:40-9:45 Stance and Motion (5 min)
 
-#### 9:45-10:00 - Talk (15 min)
+#### 9:45-9:50 - Talk (5 min)
   - Talk about goals for the year
   - Coaches give examples
   - Everyone mentally start coming up with personal goals
   - Can include weight goals, conditioning, not just wrestling stats
   - Discuss options for fun days (Andy to list off current ideas)
 
-#### 10:00-10:05 - Refresh (Outside Single Leg GROUNDED) (5 min)
-  - GOOD stance
-  - Setup - elbow tie, side step (left, left, right)
-  - Add head-pound setup
-  - Head inside, knee outside
-  - Partner sprawls today (we will teach this on Monday too)
-  - Finish: fingers wrap shin, run behind, plant knee behind ankle
-  - Grab laces, move hand above knee, shelf
-  - Crawl up leg, defeat wizzer
+#### 9:50-9:55 - Show Move (Under-hook + wrist control) (5 min)
+  - Head-pound, punch underhook
+  - Control the other wrist
+  - Head in pocket, not ear-to-ear, roll head under if you need to
+  - step in front, not behind
 
-#### 10:05-10:15 - DRILL Practice Single Leg (10 min)
-  - **GO SLOW** - focus on perfect execution + no injuries
-  - Emphasize head-pound setup
-  - MAKE SURE PARTNER SPRAWLS
+#### 9:55-10:00 - DRILL (Under-hook + wrist control) (5 min)
+
+#### 10:00-10:05 - Show Move (Two-on-one) (5 min)
+  - Hand fight to a two-on-one
+  - Good head position, 
+  - heavy on shoulder
+  - pull hand out
+  - bro hand if you can
+  - get it to the mat if you can
+
+#### 10:05-10:15 - DRILL (Two-on-one) (5 min)
+  - Get to a two-on-one
+  - use it to get to single leg
 
 #### 5 MINUTE WATER BREAK
 
-#### 10:20-10:25 - Refresh (Single Leg Defense) (5 min)
-  - 3 H's Head/Hands/Hips Defense
-  - Sprawl, hips in, laces to the mat
-  - Wizzer - very important!
-  - Look for defensive ankle pick
-  - Teach shin-wizzer, emphasize using your weight and getting a stale-mate
+#### 10:20-10:25 - Show Move (Under-hook to high-C) (5 min)
+  - Punch in underhook,
+  - move partner
+  - step back and high c
 
-#### 10:25-10:35 - DRILL Practice single leg defense (10 min) 
+#### 10:25-10:35 - DRILL (Under-hook to high-C) (10 min) 
   - **GO SLOW** - focus on perfect execution
 
 #### 10:35-10:50 DRILL - 30s Live Go (15 min)
-  - Wrestler A starts with single leg, Wrestler B defends
-  - USE GROUPS OF 3 IF NOT ENOUGH MAT SPACE!
-  - If groups of 3:
-    - [ ] 1 & 2
-    - [ ] 1 & 3
-    - [ ] 1 & 2
-    - [ ] 1 & 3
-    - [ ] 2 & 1
-    - [ ] 2 & 3
-    - [ ] 2 & 1
-    - [ ] 2 & 3
-    - [ ] 3 & 1
-    - [ ] 3 & 2
-    - [ ] 3 & 1
-    - [ ] 3 & 2
+  - Wrestler A starts with under-hook + wrist, Wrestler B defends
   - On coaches whistle
 
-#### 10:50-11:00 Conditioning (10 min)
+#### 5 MINUTE WATER BREAK
+
+#### 10:55-11:10 DRILL - 30s Live Go (15 min)
+  - Wrestler A starts with two-on-one, Wrestler B defends
+  - On coaches whistle
+
+#### 11:10-11:20 Conditioning (10 min)
   - 30 second drills
   - Team push-up and holds
   - Partner sit-ups
   - Partner leapfrogs (Coach Aaron to demonstrate)
   - Lunges
   - Extended leg holds
-  - WWKD? (What would Kenny do)
 
-#### 11:00-11:15 Game + Weight Room
-  - Split team into 2 groups 
-    - (taller partner stays in room, shorter partner goes to weight room)
-  - Half the group plays one-life/dodgeball, kids choice
-  - Half the group in the weight room, 40 seconds at machine/station
-
-#### 11:15-11:30 Game + Weight Room
-  - Groups switch from weight room to one-life/dodgeball
-  - Half the group plays one-life/dodgeball, kids choice
-  - Half the group in the weight room, 40 seconds at machine/station
+#### 11:20-11:30 Game
+  - Play one-life/dodgeball/handball
 
 

@@ -113,7 +113,6 @@ _Osseo Practice Plans - 2026/2027_
   - Partner leapfrogs (Aaron to demonstrate)
   - Lunges
   - Extended leg holds
-  - WWKD? (What would Kenny do)
 
 #### 5:00-5:10 Game (One-life) (10 min)
   - Coach Aaron explains one-life
