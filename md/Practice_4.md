@@ -62,7 +62,7 @@ _Osseo Practice Plans - 2026/2027_
   - 30 second drills
   - Team push-up and holds
   - Partner sit-ups
-  - Partner leapfrogs (Coach Aaron to demonstrate)
+  - Partner leapfrogs
   - Lunges
   - Extended leg holds
 
