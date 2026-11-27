@@ -20,19 +20,19 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 3:30-3:35 - Show Move (Underhook + wrist control) (5 min)
+#### 3:30-3:40 - DRILL (Singles and Doubles) (10 min)
+  - **GO SLOW** - focus on perfect execution + no injuries
+
+#### 3:40-3:45 - Show Move (Underhook + wrist control) (5 min)
   - Head-pound, punch underhook
   - Control the other wrist
   - Head in pocket, not ear-to-ear, roll head under if you need to
   - step in front, not behind
   - finish with knee snatch or high c
 
-#### 3:35-3:45 - DRILL (Underhook + wrist control) (10 min)
+#### 3:45-3:55 - DRILL (Underhook + wrist control) (10 min)
   - get comfortable with position
   - then finish with take-down
-
-#### 3:45-3:55 - DRILL Practice Single Leg (10 min)
-  - **GO SLOW** - focus on perfect execution + no injuries
 
 #### 5 MINUTE WATER BREAK
 
