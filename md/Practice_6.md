@@ -22,6 +22,10 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 3:30-3:40 - DRILL (Singles and Doubles) (10 min)
   - **GO SLOW** - focus on perfect execution + no injuries
+  - 10 each
+  - Double leg with setup
+  - Single leg with setup
+  - Grounded single leg with setup
 
 #### 3:40-3:45 - Show Move (Underhook + wrist control) (5 min)
   - Head-pound, punch underhook
@@ -110,9 +114,8 @@ _Osseo Practice Plans - 2026/2027_
 #### 5:00-5:10 Game (one-life) (10 min)
 
 #### 5:10-5:15 Post-practice Coach Andy Talk (5 min)
-  - Schedule reminder
   - Showering reminder
   - Think about weight class you'd like to wrestle
   - Talk about wrestle-off policy
-  - WE HAVE (optional) PRACTICE FRIDAY AND SATURDAY, TELL YOUR PARENTS!
-  - HAPPY THANKSGIVING! EAT!
+  - Talk about weight cert return, signed by parent by Thursday!
+  - Hand out headgear at some point
