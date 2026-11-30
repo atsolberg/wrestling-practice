@@ -13,7 +13,8 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export function loader() {
-  return { practices: listPractices() };
+  // Most recent practice first.
+  return { practices: listPractices().reverse() };
 }
 
 export default function Home({ loaderData }: Route.ComponentProps) {
