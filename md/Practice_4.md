@@ -19,25 +19,25 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 9:40-9:45 Stance and Motion (5 min)
 
-#### 9:45-10:00 - Talk (15 min)
+#### 9:45-10:00  Talk (15 min)
   - Stalling, cautions, false starts, penality rules
   - p1: 1 point, p2: 1 point, p3: 2 points, p4: disqualified
   - Refs will be more intentional about push-out stalling this year
     - Just pushing off the mat, not letting opponent back in, can result in stalling on you
     - Best to shoot opponent off the mat
 
-#### 10:00-10:05 - Show Move (Stand up) (5 min)
+#### 10:00-10:05 Show Move (Stand up) (5 min)
   - Drill solo against wall first
   - then with partner
 
-#### 10:05-10:15 - DRILL Practice Stand up (10 min)
+#### 10:05-10:15 DRILL Practice Stand up (10 min)
   - **GO SLOW** - focus on perfect execution
 
 #### 5 MINUTE WATER BREAK
 
-#### 10:20-10:25 - Show Move (Arm Bar) (5 min)
+#### 10:20-10:25 Show Move (Arm Bar) (5 min)
 
-#### 10:25-10:35 - DRILL Practice Arm Bar (10 min) 
+#### 10:25-10:35 DRILL Practice Arm Bar (10 min) 
   - **GO SLOW** - focus on perfect execution
 
 #### 10:35-10:50 DRILL - 30s Live Go (15 min)

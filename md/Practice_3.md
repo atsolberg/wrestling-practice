@@ -18,7 +18,7 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 3:20-3:25 Stance and Motion (5 min)
 
-#### 3:25-3:40 - Talk (15 min)
+#### 3:25-3:40  Talk (15 min)
   - Reminder: Practice expectations
     - Practice starts at 2:30! and you participate
     - Listen during instruction
@@ -40,7 +40,7 @@ _Osseo Practice Plans - 2026/2027_
       - and understanding what you're working on
       - and how you are getting back on track and back to practice
 
-#### 3:40-3:45 - Show Move (Outside Single Leg) (5 min)
+#### 3:40-3:45 Show Move (Outside Single Leg) (5 min)
   - GOOD stance
   - Setup - elbow tie, side step (left, left, right)
   - Head inside, knee outside
@@ -49,12 +49,12 @@ _Osseo Practice Plans - 2026/2027_
   - Other finishes to follow in later practices, keeping it simple now
   - **WATCH MAT SPACE**, bigs on one end, littles on the other
 
-#### 3:45-3:55 - DRILL Practice Single Leg (10 min)
+#### 3:45-3:55 DRILL Practice Single Leg (10 min)
   - **GO SLOW** - focus on perfect execution + no injuries
 
 #### 5 MINUTE WATER BREAK
 
-#### 4:00-4:05 - Show Move (Single Leg Defense) (5 min)
+#### 4:00-4:05 Show Move (Single Leg Defense) (5 min)
   - 3 H's Head/Hands/Hips Defense
   - Sprawl, hips in, laces to the mat
   - Wizzer - very important!
@@ -62,7 +62,7 @@ _Osseo Practice Plans - 2026/2027_
   - Pick hands
   - Kick out or look for basic go-behind, or reset neutral
 
-#### 4:05-4:15 - DRILL Practice single leg defense (10 min) 
+#### 4:05-4:15 DRILL Practice single leg defense (10 min) 
   - **GO SLOW** - focus on perfect execution
 
 #### 4:15-4:20 DRILL - 30s Live Go (5 min)
@@ -103,14 +103,14 @@ _Osseo Practice Plans - 2026/2027_
     - [ ] 3 & 2
   - On coaches whistle
 
-#### 4:30-4:35 - Show Move (Contested go-behind) (5 min) 
+#### 4:30-4:35 Show Move (Contested go-behind) (5 min) 
   - Chin and arm
   - Keep elbow high, not sucked underneath
   - Jump left and snap 5-10 times
   - Once their elbow hits the mat, switch hands and go behind
   - Add shuck
 
-#### 4:35-4:45 - DRILL Practice Contested go-behind (10 min)
+#### 4:35-4:45 DRILL Practice Contested go-behind (10 min)
   - **GO SLOW** - focus on perfect execution
   - Finish with shuck
 
@@ -143,6 +143,6 @@ _Osseo Practice Plans - 2026/2027_
   - Schedule reminder
   - Showering reminder
   - Think about weight class you'd like to wrestle
-  - Talk about wrestle-off policy
+   Talk about wrestle-off policy
   - WE HAVE (optional) PRACTICE FRIDAY AND SATURDAY, TELL YOUR PARENTS!
   - HAPPY THANKSGIVING! EAT!

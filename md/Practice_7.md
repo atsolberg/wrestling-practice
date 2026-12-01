@@ -20,14 +20,30 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 3:30-3:40 - DRILL (Singles and Doubles) (10 min)
-  - **GO SLOW** - focus on perfect execution + no injuries
-  - 10 each
-  - Double leg with setup
-  - Single leg with setup
-  - Grounded single leg with setup
+#### 3:30-3:35 Show Move (Two-on-one) (5 min)
+  - Hand fight to a two-on-one
+  - Good head position, 
+  - heavy on shoulder
+  - pull hand out
+  - bro hand if you can
+  - get it to the mat if you can
 
-#### 3:40-3:45 - DRILL (Countdown-takedown drill) (5 min) 
+#### 3:35-3:45 DRILL (Two-on-one) (10 min) 
+  - **GO SLOW** - focus on perfect execution
+  - get comfortable with position
+  - finish with take-down (single leg)
+
+#### 3:45-3:50 Show Move (Underhook + wrist control) (5 min)
+  - Head-pound, punch underhook
+  - Control the other wrist
+  - Head in pocket, not ear-to-ear, roll head under if you need to
+  - step in front, not behind
+  - finish with knee snatch or high c
+
+#### 3:50-4:00 DRILL (Underhook + wrist control) (10 min)
+  - get comfortable with position
+
+#### 4:00-4:05 DRILL (Countdown-takedown drill) (5 min) 
   - push with thumb-block
   - pull with high-hook + head-pound in a circle
   - underhook
@@ -38,24 +54,13 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 3:50-3:55 - Refresh (Stand up) (5 min)
+#### 4:10-4:15 Show Move (Headlock + defense) Coach Thomas - (5 min)
+  - Thomas shows what a headlock is focusing on defense
 
-#### 3:55-4:05 - DRILL (Stand up) (10 min)
-  - start with wall drill
-  - then with partner
+#### 4:15-4:25 DRILL - (Headlock + defense) (10 min)
 
-#### 4:05-4:10 - Show Move (Sit-out to Peterson) (5 min)
-  - Place left hand over right
-  - Sit to butt, elbows in
-  - Flip back to knees, should be perpendicular
-  - Grab wrist, put elbow directly below face
-  - Sit to you butt
-  - Karate kick and cover
-
-#### 4:10-4:20 - DRILL (Sit-out to Peterson) (10 min)
-
-#### 4:15-4:25 DRILL - 30s Live Go (10 min)
-  - Referee's position
+#### 4:25-4:31 Drill - 30s Live Go (6 min)
+  - Wrestler A starts with two-on-one, Wrestler B defends
   - Groups of 3:
     - [ ] 1 & 2
     - [ ] 1 & 3
@@ -71,19 +76,22 @@ _Osseo Practice Plans - 2026/2027_
     - [ ] 3 & 2
   - On coaches whistle
 
-#### 5 MINUTE WATER BREAK
-
-#### 4:30-4:35 - Show Move (Butcher) (5 min) 
-  - Start with chop-boost
-  - Keep weight off knees
-  - Reach under with both hands
-  - Walk around head
-
-#### 4:35-4:40 - DRILL (Butcher) (5 min)
-
-#### 4:40-4:53 DRILL - (Butcher Defense LIVE) (8 min)
-  - Talk about standing on butcher
-  - 30s live goes with partner from butcher position
+#### 4:31-4:37 Drill - 30s Live Go (6 min)
+  - Wrestler A starts with under-hook + wrist control, Wrestler B defends
+  - Groups of 3:
+    - [ ] 1 & 2
+    - [ ] 1 & 3
+    - [ ] 1 & 2
+    - [ ] 1 & 3
+    - [ ] 2 & 1
+    - [ ] 2 & 3
+    - [ ] 2 & 1
+    - [ ] 2 & 3
+    - [ ] 3 & 1
+    - [ ] 3 & 2
+    - [ ] 3 & 1
+    - [ ] 3 & 2
+  - On coaches whistle
 
 #### 4:53-5:00 Conditioning (7 min)
   - 30 second drills
@@ -98,6 +106,6 @@ _Osseo Practice Plans - 2026/2027_
 #### 5:10-5:15 Post-practice Coach Andy Talk (5 min)
   - Showering reminder
   - Think about weight class you'd like to wrestle
-  - Talk about wrestle-off policy
-  - Talk about weight cert return, signed by parent by Thursday!
+   Talk about wrestle-off policy
+   Talk about weight cert return, signed by parent by Thursday!
   - Hand out headgear at some point

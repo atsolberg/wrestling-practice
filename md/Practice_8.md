@@ -1,6 +1,6 @@
 _Osseo Practice Plans - 2026/2027_
 
-# Practice #8 - Tuesday Dec 2
+# Practice #8 - Wednesday Dec 2
 
 #### 2:30-3:00 Warmup Game: One-life or Dodgeball (30 min)
 
@@ -20,14 +20,15 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 3:30-3:40 - DRILL (Singles and Doubles) (10 min)
+#### 3:30-3:40 DRILL (Singles and Doubles) (10 min)
   - **GO SLOW** - focus on perfect execution + no injuries
   - 10 each
   - Double leg with setup
   - Single leg with setup
   - Grounded single leg with setup
 
-#### 3:40-3:45 - DRILL (Countdown-takedown drill) (5 min) 
+#### 3:40-3:45 DRILL (Countdown-takedown drill) (5 min) 
+  - beginner group with coach Thomas and Isaiah
   - push with thumb-block
   - pull with high-hook + head-pound in a circle
   - underhook
@@ -38,7 +39,7 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 3:50-3:55 - Show Move (Duck under) (5 min)
+#### 3:50-3:55 Show Move (Duck under) (5 min)
   - Start with collar tie
   - Grab fingers
   - Peel off
@@ -46,15 +47,15 @@ _Osseo Practice Plans - 2026/2027_
   - Shoot in, don't back in
   - Head tight, pull partner's head to the mat
 
-#### 3:55-4:05 - DRILL (Duck under) (10 min)
+#### 3:55-4:05 DRILL (Duck under) (10 min)
 
-#### 4:05-4:10 - Show Move (Sit-out to Switch) (5 min)
+#### 4:05-4:10 Show Move (Sit-out to Switch) (5 min)
   - Place left hand over right
   - Sit to butt, elbows in
   - Reach inside leg
   - Lean back and cover behind
 
-#### 4:10-4:20 - DRILL (Sit-out to Switch) (10 min)
+#### 4:10-4:20 DRILL (Sit-out to Switch) (10 min)
 
 #### 4:15-4:25 DRILL - 30s Live Go (10 min)
   - Referee's position
@@ -75,18 +76,15 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 4:30-4:35 - Show Move (Headlock + defense) (5 min) 
-  - Get kids ready for a headlock in a live match
-  - Teach legal vs illegal holds
-  - Focus on defense for Friday/Saturday matches
+#### 4:30-4:35 Show Move - (Cradle) (5 min)
 
-#### 4:35-4:40 - DRILL (Headlock + defense) (5 min)
-  - 5 each
+#### 4:35-4:45 DRILL (Cradle) (10 min)
 
-#### 4:40-4:53 DRILL - Live Match (3 periods + overtime) - (8 min)
-  - Coaches make sure partners are same experience level
+#### 4:45-4:50 Show Move (Cradle defense) (5 min)
 
-#### 4:53-5:00 Conditioning (7 min)
+#### 4:50-5:00 DRILL (Cradle defense) (10 min)
+
+#### 5:00-5:10 Conditioning (10 min)
   - 30 second drills
   - Team push-up and holds
   - Partner sit-ups
@@ -94,11 +92,4 @@ _Osseo Practice Plans - 2026/2027_
   - Lunges
   - Extended leg holds
 
-#### 5:00-5:10 Game (one-life) (10 min)
-
 #### 5:10-5:15 Post-practice Coach Andy Talk (5 min)
-  - Showering reminder
-  - Think about weight class you'd like to wrestle
-  - Talk about wrestle-off policy
-  - Talk about weight cert return, signed by parent by Thursday!
-  - Hand out headgear at some point

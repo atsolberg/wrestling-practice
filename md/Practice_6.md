@@ -20,27 +20,27 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 3:30-3:40 - DRILL (Singles and Doubles) (10 min)
+#### 3:30-3:40 DRILL (Singles and Doubles) (10 min)
   - **GO SLOW** - focus on perfect execution + no injuries
   - 10 each
   - Double leg with setup
   - Single leg with setup
   - Grounded single leg with setup
 
-#### 3:40-3:45 - Show Move (Underhook + wrist control) (5 min)
+#### 3:40-3:45 Show Move (Underhook + wrist control) (5 min)
   - Head-pound, punch underhook
   - Control the other wrist
   - Head in pocket, not ear-to-ear, roll head under if you need to
   - step in front, not behind
   - finish with knee snatch or high c
 
-#### 3:45-3:55 - DRILL (Underhook + wrist control) (10 min)
+#### 3:45-3:55 DRILL (Underhook + wrist control) (10 min)
   - get comfortable with position
   - then finish with take-down
 
 #### 5 MINUTE WATER BREAK
 
-#### 4:00-4:05 - Show Move (Two-on-one) (5 min)
+#### 4:00-4:05 Show Move (Two-on-one) (5 min)
   - Hand fight to a two-on-one
   - Good head position, 
   - heavy on shoulder
@@ -48,7 +48,7 @@ _Osseo Practice Plans - 2026/2027_
   - bro hand if you can
   - get it to the mat if you can
 
-#### 4:05-4:15 - DRILL (Two-on-one) (10 min) 
+#### 4:05-4:15 DRILL (Two-on-one) (10 min) 
   - **GO SLOW** - focus on perfect execution
   - get comfortable with position
   - finish with take-down (single leg)
@@ -89,7 +89,7 @@ _Osseo Practice Plans - 2026/2027_
     - [ ] 3 & 2
   - On coaches whistle
 
-#### 4:30-4:35 - Show Move (Countdown-takedown drill) (5 min) 
+#### 4:30-4:35 Show Move (Countdown-takedown drill) (5 min) 
   - push with thumb-block
   - pull with high-hook + head-pound in a circle
   - underhook
@@ -98,7 +98,7 @@ _Osseo Practice Plans - 2026/2027_
   - coach starts counting down from 6
   - wrestler A takes down partner before coach gets to zero
 
-#### 4:35-4:40 - DRILL (Countdown-takedown drill) (5 min)
+#### 4:35-4:40 DRILL (Countdown-takedown drill) (5 min)
 
 #### 4:40-4:53 DRILL - Live Match (3 periods + overtime) - (8 min)
   - Coaches make sure partners are same experience level
@@ -116,6 +116,6 @@ _Osseo Practice Plans - 2026/2027_
 #### 5:10-5:15 Post-practice Coach Andy Talk (5 min)
   - Showering reminder
   - Think about weight class you'd like to wrestle
-  - Talk about wrestle-off policy
-  - Talk about weight cert return, signed by parent by Thursday!
+   Talk about wrestle-off policy
+   Talk about weight cert return, signed by parent by Thursday!
   - Hand out headgear at some point

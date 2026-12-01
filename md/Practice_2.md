@@ -27,7 +27,7 @@ _Osseo Practice Plans - 2026/2027_
   - Drive to finish sideways
   - **Always** land on top, not parallel
 
-#### 3:55-4:05 - DRILL Practice double leg (10 min)
+#### 3:55-4:05 DRILL Practice double leg (10 min)
   - **GO SLOW** - focus on perfect execution
 
 #### 5 MINUTE WATER BREAK
@@ -37,18 +37,18 @@ _Osseo Practice Plans - 2026/2027_
   - Basic go-behind from stuffing head
   - Add cross-face, show cross-face technique, don't break noses
 
-#### 4:15-4:25 - DRILL Practice double leg defense (10 min) 
+#### 4:15-4:25 DRILL Practice double leg defense (10 min) 
   - **GO SLOW** - focus on perfect execution
   - Practice both head-stuff and cross-face
 
-#### 4:25-4:30 - Show Move (Contested go-behind) (5 min) 
+#### 4:25-4:30 Show Move (Contested go-behind) (5 min) 
   - Chin and arm
   - Keep elbow high, not sucked underneath
   - Jump left and snap 5-10 times
   - Once their elbow hits the mat, switch hands and go behind
   - Grab ankles, pull yourself behind
 
-#### 4:30-4:40 - DRILL Practice Contested go-behind (10 min)
+#### 4:30-4:40 DRILL Practice Contested go-behind (10 min)
   - **GO SLOW** - focus on perfect execution
 
 #### 4:40-4:50 LIVE - 30s Live Go (10 min)
