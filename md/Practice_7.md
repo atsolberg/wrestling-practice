@@ -38,15 +38,11 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 3:50-3:55 - Show Move (Duck under) (5 min)
-  - Start with collar tie
-  - Grab fingers
-  - Peel off
-  - Duck, change levels, when partner replaces hand
-  - Shoot in, don't back in
-  - Head tight, pull partner's head to the mat
+#### 3:50-3:55 - Refresh (Stand up) (5 min)
 
-#### 3:55-4:05 - DRILL (Duck under) (10 min)
+#### 3:55-4:05 - DRILL (Stand up) (10 min)
+  - start with wall drill
+  - then with partner
 
 #### 4:05-4:10 - Show Move (Sit-out to Peterson) (5 min)
   - Place left hand over right
