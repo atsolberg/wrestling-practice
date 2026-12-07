@@ -53,7 +53,7 @@ _Osseo Practice Plans - 2026/2027_
   - get comfortable with position
   - finish with take-down (single leg)
 
-#### 4:15-4:25 DRILL - 30s Live Go (10 min)
+#### 4:15-4:25 LIVE - 30s Live Go (10 min)
   - Wrestler A starts with underhook + wrist control, Wrestler B defends
   - Groups of 3:
     - [ ] 1 & 2
@@ -72,7 +72,7 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 4:25-4:30 DRILL - 30s Live Go (5 min)
+#### 4:25-4:30 LIVE - 30s Live Go (5 min)
   - Wrestler A starts with two-on-one, Wrestler B defends
   - Groups of 3:
     - [ ] 1 & 2

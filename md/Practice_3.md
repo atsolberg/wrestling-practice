@@ -65,7 +65,7 @@ _Osseo Practice Plans - 2026/2027_
 #### 4:05-4:15 DRILL Practice single leg defense (10 min) 
   - **GO SLOW** - focus on perfect execution
 
-#### 4:15-4:20 DRILL - 30s Live Go (5 min)
+#### 4:15-4:20 LIVE - 30s Live Go (5 min)
   - Wrestler A starts with single leg, Wrestler B defends
   - USE GROUPS OF 3 IF NOT ENOUGH MAT SPACE!
   - If groups of 3:
@@ -85,7 +85,7 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 4:25-4:30 DRILL - 30s Live Go (5 min)
+#### 4:25-4:30 LIVE - 30s Live Go (5 min)
   - Wrestler A starts with double leg, Wrestler B defends
   - USE GROUPS OF 3 IF NOT ENOUGH MAT SPACE!
   - If groups of 3:
@@ -114,7 +114,7 @@ _Osseo Practice Plans - 2026/2027_
   - **GO SLOW** - focus on perfect execution
   - Finish with shuck
 
-#### 4:45-4:50 DRILL - 30s Live Go - Neutral Grounded (5 min)
+#### 4:45-4:50 LIVE - 30s Live Go - Neutral Grounded (5 min)
   - If groups of 3:
     - [ ] 1 & 2
     - [ ] 1 & 3

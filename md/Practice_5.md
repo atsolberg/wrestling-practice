@@ -55,13 +55,13 @@ _Osseo Practice Plans - 2026/2027_
 #### 10:25-10:35 DRILL (Under-hook to high-C) (10 min) 
   - **GO SLOW** - focus on perfect execution
 
-#### 10:35-10:50 DRILL - 30s Live Go (15 min)
+#### 10:35-10:50 LIVE - 30s Live Go (15 min)
   - Wrestler A starts with under-hook + wrist, Wrestler B defends
   - On coaches whistle
 
 #### 5 MINUTE WATER BREAK
 
-#### 10:55-11:10 DRILL - 30s Live Go (15 min)
+#### 10:55-11:10 LIVE - 30s Live Go (15 min)
   - Wrestler A starts with two-on-one, Wrestler B defends
   - On coaches whistle
 

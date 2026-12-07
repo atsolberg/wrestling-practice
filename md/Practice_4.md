@@ -40,7 +40,7 @@ _Osseo Practice Plans - 2026/2027_
 #### 10:25-10:35 DRILL Practice Arm Bar (10 min) 
   - **GO SLOW** - focus on perfect execution
 
-#### 10:35-10:50 DRILL - 30s Live Go (15 min)
+#### 10:35-10:50 LIVE - 30s Live Go (15 min)
   - Wrestler A starts with arm bar
   - USE GROUPS OF 3 IF NOT ENOUGH MAT SPACE!
   - If groups of 3:

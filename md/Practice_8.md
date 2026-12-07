@@ -57,7 +57,7 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 4:10-4:20 DRILL (Sit-out to Switch) (10 min)
 
-#### 4:15-4:25 DRILL - 30s Live Go (10 min)
+#### 4:15-4:25 LIVE - 30s Live Go (10 min)
   - Referee's position
   - Groups of 3:
     - [ ] 1 & 2
