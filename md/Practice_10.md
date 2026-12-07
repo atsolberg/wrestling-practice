@@ -56,31 +56,31 @@ _Osseo Practice Plans - 2026/2027_
 #### 4:30-4:53 Coach Thomas, Conner, Isaiah things - talk and drill (23 min)
   Saturday Notes from Coach Thomas
    1. Bottom Work
-     - Working up to a base
-     - Keeping fingers if we peel them
-     - Head up
-     - Crawling forward or pushing back
+      - Working up to a base
+      - Keeping fingers if we peel them
+      - Head up
+      - Crawling forward or pushing back
    2. Stance
-     - Need to get lower, even if the opponent has a bad stance
-     - Keeping elbows down
-     - Head up
-     - Low enough to touch the mat
+      - Need to get lower, even if the opponent has a bad stance
+      - Keeping elbows down
+      - Head up
+      - Low enough to touch the mat
    3. Shot Setups
-     - Less time between setups. I saw a lot of kids pushing, pulling, and snapping, but all as separate actions that were not working toward taking a shot. We are waiting for our opponents.
-     - Level changes for a shot
-     - Head up
-     - Too much ear-to-ear. Need to be in pocket or temple.
+      - Less time between setups. I saw a lot of kids pushing, pulling, and snapping, but all as separate actions that were not working toward taking a shot. We are waiting for our opponents.
+      - Level changes for a shot
+      - Head up
+      - Too much ear-to-ear. Need to be in pocket or temple.
    4. Listen to the Coaches
-     - Lots of matches with kids listening to the bench rather than Isaiah and me, including coin flip decisions.
+      - Lots of matches with kids listening to the bench rather than Isaiah and me, including coin flip decisions.
    5. Mat Composure and Sportsmanship
-     - We had a few kids lose their cool on the mat. That was completely unacceptable.
-     - Winning with humility and losing with grace.
+      - We had a few kids lose their cool on the mat. That was completely unacceptable.
+      - Winning with humility and losing with grace.
    6. Owies and Boo-Boos
-     - Toughen up over little cuts.
-     - Mental realization that going to the trainer likely means you will not wrestle.
-     - You are either hurt or you're not. No toes in the water... then out of the water... then back.
-     - This is a contact sport. You're gonna get bruises and you're gonna land hard on the ground sometimes.
-     - You have to want to wrestle. I'm not going to try to convince you to wrestle through something that you say is hurting. It's your decision.
+      - Toughen up over little cuts.
+      - Mental realization that going to the trainer likely means you will not wrestle.
+      - You are either hurt or you're not. No toes in the water... then out of the water... then back.
+      - This is a contact sport. You're gonna get bruises and you're gonna land hard on the ground sometimes.
+      - You have to want to wrestle. I'm not going to try to convince you to wrestle through something that you say is hurting. It's your decision.
 
 #### 4:53-5:00 Conditioning (7 min)
   - 30 second drills
