@@ -76,4 +76,3 @@ _Osseo Practice Plans - 2026/2027_
 #### 5:00-5:10 Game (one-life) (10 min)
 
 #### 5:10-5:15 Post-practice Coach Andy Talk (5 min)
-  - Talk about schedule, bus times, for Chaska/Chan and Athena Invite
