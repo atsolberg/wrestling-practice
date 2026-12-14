@@ -38,31 +38,7 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 3:50-3:55 Show Move (Front-headlock Cow Catcher) (5 min)
-
-#### 3:55-4:10 DRILL (Front-headlock Cow Catcher) (15 min)
-
-#### 4:10-4:15 Show Move (Front-headlock Head-in-hole Go-behind) (5 min)
-
-#### 4:15-4:30 DRILL (Front-headlock Head-in-hole Go-behind) (15 min)
-
-#### 4:30-4:45 LIVE - 30s Live Go (15 min)
-  - Wrestler A starts with Front-headlock
-  - Groups of 3:
-    - [ ] 1 & 2
-    - [ ] 1 & 3
-    - [ ] 1 & 2
-    - [ ] 1 & 3
-    - [ ] 2 & 1
-    - [ ] 2 & 3
-    - [ ] 2 & 1
-    - [ ] 2 & 3
-    - [ ] 3 & 1
-    - [ ] 3 & 2
-    - [ ] 3 & 1
-    - [ ] 3 & 2
-  - On coaches whistle
-  - Referee's position for remaining time
+#### 3:50-4-45 Technique - TBD
 
 #### 4:45-5:00 Conditioning (5 min)
   - 30 second drills

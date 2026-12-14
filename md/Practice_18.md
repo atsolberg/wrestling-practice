@@ -38,32 +38,7 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 3:50-3:55 Refresh Move (Duck Under) (5 min)
-
-#### 3:55-4:10 DRILL (Duck Under) (15 min)
-
-#### 4:10-4:15 Show Move (Roll-thru Tilt) (5 min)
-  - show Paul's fireman's highlight
-
-#### 4:15-4:30 DRILL (Roll-thru Tilt) (15 min)
-
-#### 4:30-4:45 LIVE - 30s Live Go (15 min)
-  - Wrestler A starts with Cross-wrist ride
-  - Groups of 3:
-    - [ ] 1 & 2
-    - [ ] 1 & 3
-    - [ ] 1 & 2
-    - [ ] 1 & 3
-    - [ ] 2 & 1
-    - [ ] 2 & 3
-    - [ ] 2 & 1
-    - [ ] 2 & 3
-    - [ ] 3 & 1
-    - [ ] 3 & 2
-    - [ ] 3 & 1
-    - [ ] 3 & 2
-  - On coaches whistle
-  - Referee's position for remaining time
+#### 3:50-4-45 Technique - TBD
 
 #### 4:45-5:00 Conditioning (5 min)
   - 30 second drills
