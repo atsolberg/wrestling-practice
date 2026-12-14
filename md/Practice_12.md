@@ -1,6 +1,6 @@
 _Osseo Practice Plans - 2026/2027_
 
-# Practice #11 - Wednesday Dec 9th
+# Practice #12 - Wednesday Dec 9th
 
 #### 2:30-3:00 Warmup Game: One-life or Dodgeball (30 min)
 
