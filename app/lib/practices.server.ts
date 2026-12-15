@@ -13,6 +13,8 @@ export type PracticeSummary = {
   subtitle: string;
   /** Practice day as YYYY-MM-DD, read from the heading ("Monday Dec 14th"). */
   date: string | null;
+  /** Moves taught ("Show Move") or reviewed ("Refresh") in this practice. */
+  moves: { name: string; refresh: boolean }[];
 };
 
 export type Practice = PracticeSummary & { markdown: string };
@@ -29,6 +31,23 @@ function parseDate(heading: string): string | null {
   return `${year}-${String(month).padStart(2, "0")}-${m[2].padStart(2, "0")}`;
 }
 
+// Headings like "#### 3:50-3:55 Show Move (Duck Under) (5 min)" or
+// "#### 3:50-3:55 - Refresh (Double Leg) (5 min)". The move is the first
+// parenthesized part that is not the duration.
+function parseMoves(markdown: string): Practice["moves"] {
+  const moves: Practice["moves"] = [];
+  for (const [, heading] of markdown.matchAll(/^#{2,6}\s+(.+)$/gm)) {
+    const kind = heading.match(/\b(Show Move|Refresh)\b/i);
+    if (!kind) continue;
+    const name = [...heading.matchAll(/\(([^)]+)\)/g)]
+      .map((m) => m[1].trim())
+      .find((part) => !/^\d+\s*min$/i.test(part));
+    if (!name || moves.some((m) => m.name.toLowerCase() === name.toLowerCase())) continue;
+    moves.push({ name, refresh: kind[1].toLowerCase() === "refresh" });
+  }
+  return moves;
+}
+
 function parse(path: string, markdown: string): Practice {
   const base = path.split("/").pop()!.replace(/\.md$/, "");
   const number = Number(base.match(/(\d+)/)?.[1] ?? 0);
@@ -42,6 +61,7 @@ function parse(path: string, markdown: string): Practice {
     title,
     subtitle: rest.join(" · "),
     date: parseDate(heading),
+    moves: parseMoves(markdown),
     markdown,
   };
 }

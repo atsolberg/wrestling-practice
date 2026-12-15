@@ -84,6 +84,27 @@ function PracticeCard({
           {p.subtitle && (
             <span className="block text-sm text-muted">{p.subtitle}</span>
           )}
+          {p.moves.length > 0 && (
+            <span className="mt-2 flex flex-wrap gap-1.5">
+              {p.moves.map((m) => (
+                <span
+                  key={m.name}
+                  className={`rounded-full border px-2 py-0.5 text-xs font-semibold ${
+                    past
+                      ? "border-line text-muted"
+                      : "border-primary/30 bg-primary/8 text-fg"
+                  }`}
+                >
+                  {m.refresh && (
+                    <span className="mr-1 text-muted" title="Refresh">
+                      ↻
+                    </span>
+                  )}
+                  {m.name}
+                </span>
+              ))}
+            </span>
+          )}
         </span>
         <span
           aria-hidden
