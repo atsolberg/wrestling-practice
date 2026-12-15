@@ -38,17 +38,17 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 3:50-3:55 Show Move (Head-lever to arm-bar) (5 min)
+#### 3:50-3:55 Show Move (Post Hi-C) (5 min)
 
-#### 3:55-4:10 DRILL (Head-lever to arm-bar) (15 min)
+#### 3:55-4:10 DRILL (Post Hi-C) (15 min)
 
-#### 4:10-4:15 Show Move (Head-lever to half) (5 min)
+#### 4:10-4:15 Show Move (Fireman's Carry) (5 min)
+  - show Paul's fireman's highlight
 
-#### 4:15-4:30 DRILL (Head-lever to half) (15 min)
+#### 4:15-4:30 DRILL (Fireman's Carry) (15 min)
 
 #### 4:30-4:45 LIVE - 30s Live Go (15 min)
-  - Wrestler B in referee's position
-  - Wrestler A starts with wrist and head in armpit, other arm on waist
+  - Wrestler A starts with Front-headlock
   - Groups of 3:
     - [ ] 1 & 2
     - [ ] 1 & 3

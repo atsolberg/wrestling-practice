@@ -38,7 +38,17 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 3:50-4-45 Technique - TBD
+#### 3:50-3:55 Show Move (Inside position to leg attacks)
+
+#### 3:55-4:10 DRILL (Inside position to leg attacks)
+
+#### 4:10-4:15 Show Move (Whipover Cow-cather)
+
+#### 4:15-4:30 DRILL (Whipover Cow-cather)
+
+#### 4:30-4:35 Show Move (Nearside cradle)
+
+#### 4:35-4:45 DRILL (Nearside cradle)
 
 #### 4:45-5:00 Conditioning (5 min)
   - 30 second drills

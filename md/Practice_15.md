@@ -38,16 +38,54 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 3:50-4-45 Technique - TBD
+#### 3:50-3:55 Show Move (Half Nelson defense)
 
-#### 4:45-5:00 Conditioning (5 min)
+#### 3:55-4:10 DRILL (Half Nelson defense)
+
+#### 4:10-4:15 Show Move (Fireman's Carry)
+
+#### 4:15-4:30 DRILL (Firman's Carry)
+
+#### 4:30-4:43 LIVE - 30s Live Go (8 min)
+  - Wrestler A starts with a half, no wrist
+  - Wrestler B defends
+  - Groups of 3:
+    - [ ] 1 & 2
+    - [ ] 1 & 3
+    - [ ] 1 & 2
+    - [ ] 1 & 3
+    - [ ] 2 & 1
+    - [ ] 2 & 3
+    - [ ] 2 & 1
+    - [ ] 2 & 3
+    - [ ] 3 & 1
+    - [ ] 3 & 2
+    - [ ] 3 & 1
+    - [ ] 3 & 2
+
+#### 4:43-4:55 LIVE - 30s Live Go (8 min)
+  - Wrestler A starts with fireman's carry
+  - Wrestler B defends
+  - Groups of 3:
+    - [ ] 1 & 2
+    - [ ] 1 & 3
+    - [ ] 1 & 2
+    - [ ] 1 & 3
+    - [ ] 2 & 1
+    - [ ] 2 & 3
+    - [ ] 2 & 1
+    - [ ] 2 & 3
+    - [ ] 3 & 1
+    - [ ] 3 & 2
+    - [ ] 3 & 1
+    - [ ] 3 & 2
+
+#### 4:55-5:00 Conditioning (5 min)
   - 30 second drills
   - Team push-up and holds
   - Partner sit-ups
   - Partner leapfrogs
   - Lunges
   - Extended leg holds
-
-#### 5:00-5:10 Game (one-life) (10 min)
 
 #### 5:10-5:15 Post-practice Coach Andy Talk (5 min)

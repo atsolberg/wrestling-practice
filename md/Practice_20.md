@@ -38,17 +38,16 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 3:50-3:55 Show Move (Mat Return) (5 min)
+#### 3:50-3:55 Refresh Move (Duck Under) (5 min)
 
-#### 3:55-4:10 DRILL (Mat Return) (15 min)
+#### 3:55-4:10 DRILL (Duck Under) (15 min)
 
-#### 4:10-4:15 Show Move (Mat Return Defense) (5 min)
+#### 4:10-4:15 Show Move (Roll-thru Tilt) (5 min)
 
-#### 4:15-4:30 DRILL (Mat Return Defense) (15 min)
+#### 4:15-4:30 DRILL (Roll-thru Tilt) (15 min)
 
 #### 4:30-4:45 LIVE - 30s Live Go (15 min)
-  - Wrestler A starts on feet
-  - Wrestler B lock hands around waist
+  - Wrestler A starts with Cross-wrist ride
   - Groups of 3:
     - [ ] 1 & 2
     - [ ] 1 & 3

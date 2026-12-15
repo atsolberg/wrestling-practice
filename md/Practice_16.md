@@ -38,7 +38,32 @@ _Osseo Practice Plans - 2026/2027_
 
 #### 5 MINUTE WATER BREAK
 
-#### 3:50-4-45 Technique - TBD
+#### 3:50-3:55 Show Move (Head-lever to arm-bar) (5 min)
+
+#### 3:55-4:10 DRILL (Head-lever to arm-bar) (15 min)
+
+#### 4:10-4:15 Show Move (Head-lever to half) (5 min)
+
+#### 4:15-4:30 DRILL (Head-lever to half) (15 min)
+
+#### 4:30-4:45 LIVE - 30s Live Go (15 min)
+  - Wrestler B in referee's position
+  - Wrestler A starts with wrist and head in armpit, other arm on waist
+  - Groups of 3:
+    - [ ] 1 & 2
+    - [ ] 1 & 3
+    - [ ] 1 & 2
+    - [ ] 1 & 3
+    - [ ] 2 & 1
+    - [ ] 2 & 3
+    - [ ] 2 & 1
+    - [ ] 2 & 3
+    - [ ] 3 & 1
+    - [ ] 3 & 2
+    - [ ] 3 & 1
+    - [ ] 3 & 2
+  - On coaches whistle
+  - Referee's position for remaining time
 
 #### 4:45-5:00 Conditioning (5 min)
   - 30 second drills
